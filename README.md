@@ -41,7 +41,7 @@ In the 0.3 version, the `<media/>` tag was introduced in favor of `<image/>`, wh
 
 #### Aliases
 - `<audio />` - variation of `<media />` tag that allows only audio files
-- `<image />` - variation of `<media />` tag that allows only images and videos (for backwards compatibilty, can be disabled with `video="false"`)
+- `<image />` - variation of `<media />` tag that allows only images and videos (for backwards compatibility, can be disabled with `video="false"`)
 - `<video />` - variation of `<media />` tag that allows only videos
 
 ## User-facing differences from the original version
